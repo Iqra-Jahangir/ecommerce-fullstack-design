@@ -1,3 +1,4 @@
+const BASE = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
 const mongoose = require('mongoose');
 
 const productSchema = new mongoose.Schema({
