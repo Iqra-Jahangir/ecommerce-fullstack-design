@@ -3,7 +3,7 @@
 A fully functional eCommerce web application built with React, Node.js, Express and MongoDB.
 
 ## Live Demo
-- Frontend(not fully functional on vercel): https://ecommerce-fullstack-design.vercel.app
+- Frontend: https://ecommerce-fullstack-design.vercel.app
 ## Tech Stack
 - Frontend: React.js, CSS3, Flexbox, CSS Grid
 - Backend: Node.js, Express.js
